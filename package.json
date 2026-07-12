@@ -11,8 +11,8 @@
     "preview": "vite preview",
     "lint": "eslint .",
     "format": "prettier --write .",
-    "predeploy": "npm run build",
-    "deploy": "gh-pages -d out"
+    "predeploy": "npm run build && node scripts/generate-spa.mjs",
+    "deploy": "gh-pages -d .output/public"
   },
   "dependencies": {
     "@hookform/resolvers": "^5.2.2",
